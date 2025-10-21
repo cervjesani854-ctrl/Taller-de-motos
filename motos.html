@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller de Motos Cervantes</title>
+  <style>
+    /* ==== ESTILOS GENERALES ==== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #0f0f0f;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    /* ==== ENCABEZADO ==== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      background-color: #1b1b1b;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      color: #ffcc00;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #f5f5f5;
+      text-decoration: none;
+      margin: 0 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* ==== HERO ==== */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1526178613552-2b45c7b2c10b?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 2rem;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background-color: #ffcc00;
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ffdd33;
+    }
+
+    /* ==== SERVICIOS ==== */
+    .servicios {
+      padding: 4rem 2rem;
+      text-align: center;
+      background-color: #121212;
+    }
+
+    .servicios h2 {
+      margin-bottom: 2rem;
+      color: #ffcc00;
+    }
+
+    .servicios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .servicio {
+      background-color: #1b1b1b;
+      padding: 2rem;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .servicio:hover {
+      transform: translateY(-5px);
+    }
+
+    .servicio img {
+      width: 80px;
+      margin-bottom: 1rem;
+    }
+
+    /* ==== NOSOTROS ==== */
+    .nosotros {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .nosotros h2 {
+      color: #ffcc00;
+      margin-bottom: 1rem;
+    }
+
+    /* ==== CONTACTO ==== */
+    .contacto {
+      padding: 4rem 2rem;
+      text-align: center;
+      background-color: #121212;
+    }
+
+    .contacto h2 {
+      color: #ffcc00;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #1b1b1b;
+      color: #999;
+      font-size: 0.9rem;
+    }
+
+    /* ==== RESPONSIVE ==== */
+    @media (max-width: 768px) {
+      .hero-text h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        margin: 0 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==== ENCABEZADO ==== -->
+  <header>
+    <div class="logo"> Cervantes Motors</div>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ==== HERO ==== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Mantenimiento y reparación de motos</h1>
+      <p>Tu moto en las mejores manos. Servicio rápido, confiable y con estilo.</p>
+      <a href="https://api.whatsapp.com/send/?phone=%2B528343642747&text&type=phone_number&app_absent=0" class="btn">Agenda tu cita</a>
+    </div>
+  </section>
+
+  <!-- ==== SERVICIOS ==== -->
+  <section id="servicios" class="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios-grid">
+      <div class="servicio">
+        <img src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png" alt="Mantenimiento" />
+        <h3>Mantenimiento General</h3>
+        <p>Cambio de aceite, filtros y revisión completa.</p>
+      </div>
+      <div class="servicio">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331970.png" alt="Reparación" />
+        <h3>Reparación Mecánica</h3>
+        <p>Solución a fallas eléctricas, motor, frenos y más.</p>
+      </div>
+      <div class="servicio">
+        <img src="https://cdn-icons-png.flaticon.com/512/2545/2545605.png" alt="Personalización" />
+        <h3>Personalización</h3>
+        <p>Pintura, detalles estéticos y mejora de rendimiento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== NOSOTROS ==== -->
+  <section id="nosotros" class="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos apasionados de las motos. En <strong>En Cervantes Motors</strong> nos encanta cuidar y potenciar tu moto como si fuera nuestra.</p>
+  </section>
+
+  <!-- ==== CONTACTO ==== -->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Calle Revolucion , Col.Liberal, Ciudad Victoria</p>
+    <p>📞 +52 8343642747</p>
+    <p>📧 cervjesani854@gmail.com</p>
+  </section>
+
+  <!-- ==== FOOTER ==== -->
+  <footer>
+    <p>© 2025 Cervantes Motors. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
